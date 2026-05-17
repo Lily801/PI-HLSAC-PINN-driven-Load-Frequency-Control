@@ -46,8 +46,17 @@ The observation space (30‑dimensional) includes frequencies, COI angle, relati
 - Gymnasium, NumPy, Pandas, Matplotlib
 
 Install dependencies:
+
 ```bash
 pip install torch gymnasium stable-baselines3 andes pandas numpy matplotlib scipy
+```
+
+## usage
+### Train all algorithms 
+python algo_PIHLSAC.py train
+
+### Test trained models 
+python algo_PIHLSAC.py test
 
 ## License
 This project is released under the MIT License.
