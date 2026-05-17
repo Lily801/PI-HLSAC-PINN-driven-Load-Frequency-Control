@@ -1,4 +1,4 @@
-# PI-HLSAC：PINN-driven Load Frequency Control
+# PI-HLSAC：PINN-Driven RL for Load Frequency Control
 
 This repository contains the official implementation of **PI-HLSAC** (Physics-Informed Hierarchical LSTM Attention Soft Actor–Critic), a safety-aware deep reinforcement learning framework for transient stability control in multi‑machine power systems. The method integrates a Swing‑Equation Physics‑Informed Neural Network (PINN) as a safety critic into the Hierarchical LSTM Attention SAC algorithm. The code also includes baseline implementations of SAC, PPO, and DDPG using Stable‑Baselines3 for comparison.
 
@@ -69,7 +69,8 @@ pip install torch gymnasium stable-baselines3 andes pandas numpy matplotlib scip
  --python algo_PIHLSAC.py test
 
 ## License
-This project is released under the MIT License.
+
+No license. All rights reserved. The code is provided for viewing purposes only and may not be reused without permission.
 
 ## Acknowledgments
 ANDES (https://github.com/cuihantao/andes) for the power system simulation engine.
