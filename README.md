@@ -6,7 +6,6 @@ This repository contains the official implementation of **PI-HLSAC** (Physics-In
 
 - **Physics‑Informed Safety Network**: A PINN trained on the swing equation predicts a safety margin for each state–action pair. The safety margin is used to guide exploration and to augment the reward signal.
 - **Hierarchical LSTM with Multi‑Head Attention**: Encodes heterogeneous physical signals (frequencies, angles, voltages, power flows) into a compact latent representation.
-- **Layered Safety Constraints (LASBF)**: Implements immediate safety bounds (action limits and ramp‑rate limits) directly in the environment.
 - **Dynamic Safety Threshold**: The safety threshold can be adapted during training to balance performance and safety.
 - **Extensible Framework**: All algorithms (PI‑HLSAC, SAC, PPO, DDPG) share the same environment wrapper and evaluation pipelines.
 
