@@ -51,7 +51,13 @@ Install dependencies:
 pip install torch gymnasium stable-baselines3 andes pandas numpy matplotlib scipy
 ```
 
-## usage
+## Usage
+### Repository Structure
+├── algo_PIHLSAC.py         # Main training/testing script (PI-HLSAC + SB3 baselines)
+├── env_andes.py           # Custom Gym environment based on ANDES
+├── ieee14_andes1.xlsx        # ANDES case file 
+├── train/                    # Created during training – logs, models, safety data
+└── test/                     # Created during testing – evaluation results
 ### Train all algorithms 
 python algo_PIHLSAC.py train
 
