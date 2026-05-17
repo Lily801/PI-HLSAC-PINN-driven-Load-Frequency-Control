@@ -53,16 +53,18 @@ pip install torch gymnasium stable-baselines3 andes pandas numpy matplotlib scip
 
 ## Usage
 ### Repository Structure
+.
 ├── algo_PIHLSAC.py         # Main training/testing script (PI-HLSAC + SB3 baselines)
 ├── env_andes.py           # Custom Gym environment based on ANDES
 ├── ieee14_andes1.xlsx        # ANDES case file 
-├── train/                    # Created during training – logs, models, safety data
-└── test/                     # Created during testing – evaluation results
+├── train/                    # Created during training 
+└── test/                     # Created during testing
+
 ### Train all algorithms 
-python algo_PIHLSAC.py train
+   -python algo_PIHLSAC.py train
 
 ### Test trained models 
-python algo_PIHLSAC.py test
+   -python algo_PIHLSAC.py test
 
 ## License
 This project is released under the MIT License.
